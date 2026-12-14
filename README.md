@@ -2,7 +2,7 @@
 
 A free dashboard that checks the SEO of every video on a YouTube channel and tells you exactly what to fix — without clicking through YouTube Studio one video at a time.
 
-**Live app:** https://vaibhavkumar-wpdev.github.io/youtube-seo-analyzer/
+**Live app:** https://vaibhav-kumar-dev.github.io/youtube-seo-analyzer/
 
 ![Dashboard with demo data](docs/screenshot.jpg)
 
@@ -34,7 +34,7 @@ You need a free YouTube Data API key from Google Cloud.
 3. **APIs & Services → Library →** search **YouTube Data API v3 → Enable**.
 4. **APIs & Services → Credentials → Create credentials → API key.** Copy it.
 5. Edit the key and lock it down:
-   - **Application restrictions → Websites →** add `https://vaibhavkumar-wpdev.github.io/*` (or your own site).
+   - **Application restrictions → Websites →** add `https://vaibhav-kumar-dev.github.io/*` (or your own site).
    - **API restrictions →** YouTube Data API v3.
 6. Open the app → **Settings** → paste the key, add your channel handle (like `@TadakBoom`) → **Save and analyze**.
 
@@ -46,7 +46,7 @@ An API key only sees public videos. To check videos before they go live, sign in
 
 1. **OAuth consent screen →** User type **External** → add your own Google account as a **test user**.
 2. **Credentials → Create credentials → OAuth client ID → Web application.**
-3. **Authorised JavaScript origins:** `https://vaibhavkumar-wpdev.github.io`
+3. **Authorised JavaScript origins:** `https://vaibhav-kumar-dev.github.io`
 4. Paste the Client ID in **Settings → Google sign-in** and press **Sign in with Google**.
 
 ## The checks
